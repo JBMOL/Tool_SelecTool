@@ -30,6 +30,7 @@ PACKAGE CONTENTS
 - main.py               : manual entry point
 - selectool_tool/       : modular tool package
   - constants.py        : tool metadata and Maya control names
+  - styles.py           : dark UI theme
 
 FEATURES
 --------

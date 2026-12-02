@@ -32,7 +32,7 @@ def _install_files():
     source_package = os.path.join(source_dir, PACKAGE_NAME)
     source_launcher = os.path.join(source_dir, LAUNCHER_NAME)
     source_icon = os.path.join(source_package, "icons", ICON_NAME)
-    files = ("__init__.py", "constants.py", "core.py", "ui.py")
+    files = ("__init__.py", "constants.py", "core.py", "styles.py", "ui.py")
     if (
         not os.path.isfile(source_launcher)
         or not os.path.isfile(source_icon)
